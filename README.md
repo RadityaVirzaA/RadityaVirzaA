@@ -3,9 +3,9 @@
 # Hi, I'm Raditya Virza 👋
 
 **AI & Automation Builder** based in **Jabodetabek, Indonesia** 🇮🇩  
-Building practical AI tools, data pipelines, and web apps for **business operations, export trade, and market intelligence**.
+Building practical AI systems, market intelligence dashboards, and trade tooling for **Fintech, Export Business, and Applied AI**.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-radityavirzaa.github.io-0f172a?style=flat-square&logo=githubpages&logoColor=white)](https://radityavirzaa.github.io)
+[![Portfolio](https://img.shields.io/badge/Live_Portfolio-radityavirzaa.github.io-0f172a?style=flat-square&logo=githubpages&logoColor=white)](https://radityavirzaa.github.io)
 [![Email](https://img.shields.io/badge/Email-radityavirza2629@gmail.com-2563eb?style=flat-square&logo=gmail&logoColor=white)](mailto:radityavirza2629@gmail.com)
 
 </div>
@@ -14,21 +14,22 @@ Building practical AI tools, data pipelines, and web apps for **business operati
 
 ### 🚀 Featured Projects
 
-| Project | What It Does | Stack |
+| Project | What It Does | Live / Stack |
 |---|---|---|
-| **[seminar-radar-ai](https://github.com/RadityaVirzaA/seminar-radar-ai)** | Automated AI radar that collects Jabodetabek offline seminars & networking events (Luma, Meetup, AllEvents, News RSS), curates & scores them via Gemini 2.5 Flash, and delivers a mobile-friendly HTML digest to Gmail twice daily. | `Python` `Gemini API` `GitHub Actions` `SMTP` |
-| **[project_parkir](https://github.com/RadityaVirzaA/project_parkir)** | Web-based parking management application built with JavaScript. | `JavaScript` `Web` |
+| **[idx-macro-brief](https://github.com/RadityaVirzaA/idx-macro-brief)** | Indonesia Macro, Global Commodities (Gold, Oil, Copper, Coffee, USD/IDR) & Multi-Sector IDX Intelligence Dashboard with 30D SVG sparklines, live headlines, and Gemini 2.5 Flash daily synthesis via GitHub Actions. | **[Live Dashboard →](https://radityavirzaa.github.io/idx-macro-brief/)** <br> `Python` `Gemini API` `GitHub Actions` `JS` |
+| **[export-copilot-id](https://github.com/RadityaVirzaA/export-copilot-id)** | Interactive Indonesian Export Trade Desk: live FX rates (USD/EUR/AED/SGD/JPY → IDR), Incoterms 2020 (EXW/FOB/CFR/CIF) margin & FX shock simulator, 1-click buyer quotation, HS Code lookup & B2B buyer red-flag screener. | **[Live Web App →](https://radityavirzaa.github.io/export-copilot-id/)** <br> `JavaScript` `Live FX API` `Incoterms 2020` |
+| **[seminar-radar-ai](https://github.com/RadityaVirzaA/seminar-radar-ai)** | Zero-server AI curation pipeline monitoring Luma, Meetup, AllEvents & News RSS for offline Jabodetabek seminars (AI, Fintech/IDX, Export Business), scored via Gemini 2.5 Flash and sent to Gmail twice daily. | **[Inspect Code →](https://github.com/RadityaVirzaA/seminar-radar-ai)** <br> `Python` `Gemini API` `GitHub Actions` `SMTP` |
 
 ---
 
 ### 🛠️ Focus & Stack
 
-- **AI & Automation:** LLM integration (Gemini API), structured extraction, scheduled workflows (`GitHub Actions`), web data collection
-- **Languages & Web:** `Python`, `JavaScript`, `HTML/CSS`, `SQL`
-- **Domain Interests:** AI Products, Fintech & Capital Markets, Export Trade & B2B Automation
+- **AI & Automation:** LLM structured extraction (`Gemini 2.5 Flash`), scheduled zero-server pipelines (`GitHub Actions`), web & RSS intelligence
+- **Languages & Web:** `Python`, `JavaScript`, `HTML5 / CSS3`, `REST APIs`
+- **Domain Focus:** Applied AI Products · Indonesian Capital Markets & Commodities · Export Trade Operations
 
 ---
 
 ### 🤝 Open To
 - AI Hackathons & Builder Communities in Jakarta / Jabodetabek
-- Collaborating on practical AI tools, automation workflows, and early-stage product prototypes
+- Collaborating on practical AI tools, fintech/market prototypes, and lean B2B automation
