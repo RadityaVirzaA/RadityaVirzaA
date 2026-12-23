@@ -2,7 +2,7 @@
 
 Builder in Jabodetabek, Indonesia. I make practical Python pipelines and browser tools for Indonesian export trade, IDX market tracking, and AI workflows.
 
-[Portfolio](https://radityavirzaa.github.io) · [Email](mailto:radityavirza2629@gmail.com)
+[Portfolio](https://radityavirzaa.github.io) · [LinkedIn](https://www.linkedin.com/in/radityavirza/) · [Email](mailto:radityavirza2629@gmail.com)
 
 ---
 
